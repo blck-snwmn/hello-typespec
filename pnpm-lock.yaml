@@ -231,8 +231,8 @@ importers:
         specifier: 1.17.0
         version: 1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11))(@typespec/http@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11)))(@typespec/openapi@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11))(@typespec/http@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11))))
       '@typespec/rest':
-        specifier: 0.87.0
-        version: 0.87.0(@typespec/compiler@1.17.0(@types/node@26.6.11))(@typespec/http@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11)))
+        specifier: 0.88.0
+        version: 0.88.0(@typespec/compiler@1.17.0(@types/node@26.6.11))(@typespec/http@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11)))
 
 packages:
 
@@ -745,12 +745,12 @@ packages:
       '@typespec/compiler': ^1.17.0
       '@typespec/http': ^1.17.0
 
-  '@typespec/rest@0.87.0':
-    resolution: {integrity: sha512-Oi47F6IJWyP/efMXf+OUwJTKRrfPpsXPzFZIxG5x2HpAgTwQ0xAUPkrQ6XoQ4rdmwN3XPm0nV54lw5GKljB9LQ==}
+  '@typespec/rest@0.88.0':
+    resolution: {integrity: sha512-xWJ+bZ5AEe+PGrzyjqBamaBqpgdCHDygJIPX9HP9NAFfwPoompuMV1WqohDEkH7htFs06vECWQ+UeX8cU5bcwg==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
-      '@typespec/compiler': ^1.17.0
-      '@typespec/http': ^1.17.0
+      '@typespec/compiler': ^1.18.0
+      '@typespec/http': ^1.18.0
 
   '@vitest/coverage-v8@5.1.2':
     resolution: {integrity: sha512-VG0JLv0T4kr1fR6QAfe8PTou+Frc4t0u4j+oKgDH3djJpFawzBfGyX14/z56NXoCTNem3OEphzCJhc4DkE62xQ==}
@@ -1808,7 +1808,7 @@ snapshots:
       '@typespec/compiler': 1.17.0(@types/node@26.6.11)
       '@typespec/http': 1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11))
 
-  '@typespec/rest@0.87.0(@typespec/compiler@1.17.0(@types/node@26.6.11))(@typespec/http@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11)))':
+  '@typespec/rest@0.88.0(@typespec/compiler@1.17.0(@types/node@26.6.11))(@typespec/http@1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11)))':
     dependencies:
       '@typespec/compiler': 1.17.0(@types/node@26.6.11)
       '@typespec/http': 1.17.0(@typespec/compiler@1.17.0(@types/node@26.6.11))
