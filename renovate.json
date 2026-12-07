@@ -2,5 +2,13 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "local>blck-snwmn/renovate-config"
+  ],
+  "packageRules": [
+    {
+      "matchPackageNames": [
+        "/^@typespec//"
+      ],
+      "groupName": "typespec"
+    }
   ]
 }
