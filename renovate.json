@@ -9,6 +9,13 @@
         "/^@typespec//"
       ],
       "groupName": "typespec"
+    },
+    {
+      "description": "TypeScript 7.0 ships no compiler API, and openapi-typescript uses it (ts.factory.createKeywordTypeNode). Skip only 7.0.x so that the 7.1 PR, which is to bring a new API, shows up as the signal to try again.",
+      "matchPackageNames": [
+        "typescript"
+      ],
+      "allowedVersions": "!/^7\\.0\\./"
     }
   ]
 }
