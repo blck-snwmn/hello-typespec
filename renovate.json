@@ -9,6 +9,16 @@
         "/^@typespec//"
       ],
       "groupName": "typespec"
+    },
+    {
+      "description": "Automerge minor updates of TypeSpec: CI compiles the spec, regenerates the OpenAPI, TypeScript and Go code, and fails if the result differs from the committed code",
+      "matchPackageNames": [
+        "/^@typespec//"
+      ],
+      "matchUpdateTypes": [
+        "minor"
+      ],
+      "automerge": true
     }
   ]
 }
