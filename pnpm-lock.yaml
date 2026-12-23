@@ -195,8 +195,8 @@ importers:
   typescript:
     dependencies:
       '@hono/node-server':
-        specifier: 2.1.12
-        version: 2.1.12(hono@5.0.3)
+        specifier: 2.1.13
+        version: 2.1.13(hono@5.0.3)
       hono:
         specifier: 5.0.3
         version: 5.0.3
@@ -282,8 +282,8 @@ packages:
     peerDependencies:
       hono: ^4
 
-  '@hono/node-server@2.1.12':
-    resolution: {integrity: sha512-OgjlUO5pFUPNRYfymDdtefyUZyzD8cEf5PspbyL/zypoJpQnJVpkllrVA52JUhIM4te4f7atommq9hqij4MqHQ==}
+  '@hono/node-server@2.1.13':
+    resolution: {integrity: sha512-/GunSCimhJKMmv3jREzs5qk1DlWxjETtyxlqsQBSEsG7LUUeVpD2VEwrDsCqU4jdedRodnhJpOHW/64iugnQiw==}
     engines: {node: '>=20'}
     peerDependencies:
       hono: ^4 || ^5.0.0-0
@@ -1397,7 +1397,7 @@ snapshots:
     dependencies:
       hono: 5.0.3
 
-  '@hono/node-server@2.1.12(hono@5.0.3)':
+  '@hono/node-server@2.1.13(hono@5.0.3)':
     dependencies:
       hono: 5.0.3
 
