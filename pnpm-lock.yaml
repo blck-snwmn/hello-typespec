@@ -196,17 +196,17 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: 2.1.13
-        version: 2.1.13(hono@5.0.4)
+        version: 2.1.13(hono@5.0.5)
       hono:
-        specifier: 5.0.4
-        version: 5.0.4
+        specifier: 5.0.5
+        version: 5.0.5
       uuid:
         specifier: 14.0.3
         version: 14.0.3
     devDependencies:
       '@hono/vite-dev-server':
         specifier: 0.26.1
-        version: 0.26.1(hono@5.0.4)
+        version: 0.26.1(hono@5.0.5)
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -919,8 +919,8 @@ packages:
     resolution: {integrity: sha512-QRbvDIbx6YklUe6RxeTeleMR0yv3cYH6PsPZHcnVn7xv7zO1BHN8r0XETu8n6Ye3Q+ahtSarc3WgtNWmehIBfA==}
     engines: {node: '>=18'}
 
-  hono@5.0.4:
-    resolution: {integrity: sha512-W/f29eDpgufXaNC7fciTRv5kWzK8clsJ5a6iK2qqqFA/z+t+Px7XkzV57TTwwOPLZEi2eCzYBEePyJ/vHQQ4nQ==}
+  hono@5.0.5:
+    resolution: {integrity: sha512-mvf36xYOsOlniL5LK7y1wyFKoF3YjoMDn82/IXNgTsYy9XXkpgr3/sfasrgo+ezNMwFjdS9uTOIjiHvtSztumw==}
     engines: {node: '>=22.12.0'}
 
   https-proxy-agent@7.0.6:
@@ -1393,18 +1393,18 @@ snapshots:
 
   '@bcoe/v8-coverage@1.0.2': {}
 
-  '@hono/node-server@1.19.14(hono@5.0.4)':
+  '@hono/node-server@1.19.14(hono@5.0.5)':
     dependencies:
-      hono: 5.0.4
+      hono: 5.0.5
 
-  '@hono/node-server@2.1.13(hono@5.0.4)':
+  '@hono/node-server@2.1.13(hono@5.0.5)':
     dependencies:
-      hono: 5.0.4
+      hono: 5.0.5
 
-  '@hono/vite-dev-server@0.26.1(hono@5.0.4)':
+  '@hono/vite-dev-server@0.26.1(hono@5.0.5)':
     dependencies:
-      '@hono/node-server': 1.19.14(hono@5.0.4)
-      hono: 5.0.4
+      '@hono/node-server': 1.19.14(hono@5.0.5)
+      hono: 5.0.5
       minimatch: 9.0.5
 
   '@inquirer/ansi@2.1.1': {}
@@ -1890,7 +1890,7 @@ snapshots:
 
   get-east-asian-width@1.6.0: {}
 
-  hono@5.0.4: {}
+  hono@5.0.5: {}
 
   https-proxy-agent@7.0.6(supports-color@10.2.2):
     dependencies:
